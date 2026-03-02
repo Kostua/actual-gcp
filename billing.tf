@@ -1,4 +1,5 @@
 resource "google_billing_budget" "budget" {
+  depends_on      = [google_project_service.project]
   billing_account = data.google_billing_account.billing_account.id
   display_name    = "Monthly Budget Alert"
   amount {

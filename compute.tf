@@ -1,4 +1,5 @@
 resource "google_service_account" "container_host" {
+  depends_on   = [google_project_service.project]
   account_id   = "container-host-sa"
   display_name = "Custom SA for Container Host VM Instance"
 }
