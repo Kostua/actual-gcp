@@ -1,0 +1,20 @@
+.terraform/
+.terraform.lock.hcl
+
+*.tfstate
+*.tfstate.*
+
+*.tfvars
+*.tfvars.json
+
+sensitive.auto.tfvars
+
+*.log
+.terraform.tfstate.lock.info
+
+# Стандартный мусор
+.git/
+.DS_Store
+node_modules/
+dist/
+build/

@@ -1,10 +1,10 @@
 terraform {
   cloud {
 
-    organization = "your-organization"
+    organization = "cloudbits"
 
     workspaces {
-      name = "your-workspace"
+      name = "ActualGCP"
     }
   }
 }
