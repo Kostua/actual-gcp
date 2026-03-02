@@ -49,7 +49,7 @@ resource "google_compute_firewall" "allow_ssh_proxy" {
 
 resource "google_compute_firewall" "allow_ssh" {
   name        = "allow-ssh"
-  description = "Allows SSH from anywhere. Recommended to use only when absolutely necessary."
+  description = "Allows SSH only from a specific trusted IP address."
   network     = google_compute_network.vpc_network.name
 
   allow {
@@ -60,6 +60,6 @@ resource "google_compute_firewall" "allow_ssh" {
   direction   = "INGRESS"
   target_tags = ["allow-ssh"]
 
-  source_ranges = ["0.0.0.0/0"]
+  source_ranges = ["172.219.39.34/32"]
   priority      = "1000"
 }
