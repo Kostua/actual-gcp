@@ -47,3 +47,9 @@ variable "vm_size" {
   type        = string
   description = "VM instance type."
 }
+
+variable "trusted_ssh_ip" {
+  type        = string
+  description = "Trusted IP address (CIDR) allowed direct SSH access (e.g. 1.2.3.4/32)"
+  default     = "0.0.0.0/0"
+}

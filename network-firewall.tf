@@ -60,6 +60,6 @@ resource "google_compute_firewall" "allow_ssh" {
   direction   = "INGRESS"
   target_tags = ["allow-ssh"]
 
-  source_ranges = ["172.219.39.34/32"]
+  source_ranges = [var.trusted_ssh_ip]
   priority      = "1000"
 }
